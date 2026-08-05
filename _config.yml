@@ -1,0 +1,22 @@
+# GitHub Pages configuration for the Bulkn info site.
+#
+# This repo exists for two URLs that App Store Connect requires and the app repo cannot serve:
+# a privacy policy (needed before external TestFlight, and by App Review 5.1.3 for any HealthKit
+# app) and a support page (needed at submission). Everything here is public by design.
+#
+# Pages builds this with Jekyll. Write Markdown; the theme renders it. Do not hand-edit HTML.
+
+title: Bulkn
+description: A native iOS weightlifting app — plan your training, log your lifts, watch the numbers move.
+theme: jekyll-theme-cayman
+
+# The header buttons the Cayman theme renders. Off: this is an information site, not a download
+# page — the app is distributed through TestFlight and, later, the App Store.
+show_downloads: false
+
+# Belt and braces alongside the explicit `permalink:` in each page's front matter, so a page added
+# later without one still gets a clean URL rather than `.html`.
+permalink: pretty
+
+exclude:
+  - README.md
